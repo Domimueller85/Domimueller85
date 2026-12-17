@@ -1,27 +1,34 @@
-<!-- TODO: UPDATE LINKS -->
+# Hi, ich bin Mobi 🦅
 
-[View this example site here]: https://example-astro-server-islands.netlify.app/
-[This example site is accompanied by a guide in the Netlify developer hub]: https://developers.netlify.com/
-[Deploy to Netlify]: https://app.netlify.com/start/deploy?repository=https://github.com/netlify/examples/&create_from_path=examples/frameworks/astro-server-islands&utm_campaign=dx-examples
+**Koch und Entwickler. Ich baue sichere, lokale Agenten der Zukunft.**
 
-![Netlify Examples](https://github.com/netlify/examples/assets/5865/4145aa2f-b915-404f-af02-deacee24f7bf)
+> Mit Liebe zum kleinsten Detail, perfekt funktionsfähig angepasst,
+> mit Hingabe zur Perfektion und außerordentlich professionell.
+> Wie immer, nur schlimmer.
 
-# Astro server islands example
+KI ist mein Werkzeug. Ideen, Entscheidungen, Tests und Geduld sind meine.
 
-- [View this example site here]
-- [This example site is accompanied by a guide in the Netlify developer hub]
+## Mein großes Projekt
 
-## Clone and deploy this example
+Ein Herz, ein Wächter, klare Module — kein großer Code-Haufen:
 
-Deploy your own version of this example site, by clicking the button below. This will automatically:
+- **❤️ mobi-AgE-T** — das Herz: Security- und Privacy-Agent mit klaren Regeln, Least Privilege und Nachweisen.
+- **🛡️ Quantum Guardian** — der Wächter: passt auf Links, Passwörter, Dateien und Sticker auf.
+- **⌨️ MoBi-Quantum-Tastatur** — eigene Android-Tastatur mit QWERTZ, ß, OLED-Neon, eigenen Stickern, Zwischenablage, Notizblock, Übersetzer, QR-Scanner und Sicherheits-Wächtern.
+- **🤖 mini-bot-quantum** — lokales Funknetz ohne Internet und ohne laufende Kosten: Chat, Telefonie, Sprachmemos, QR-Verbindung und Übersetzung.
+- **🎸 MoBiz Amp** — Gitarren-Amp als Android- und Windows-App, aus meiner eigenen Vorlage.
 
-- Clone a copy of this example from the [examples repo](https://github.com/netlify/examples) to your own GitHub account
-- Create a new project in your [Netlify account](https://app.netlify.com/?utm_medium=social&utm_source=github&utm_campaign=devex-ph&utm_content=devex-examples), linked to your new repo
-- Create an automated deployment pipeline to watch for changes on your repo
-- Build and deploy your new site
+## Meine Regeln
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)][Deploy to Netlify]
+- **Lokal zuerst:** keine Cloud, wo sie nicht nötig ist. Keine heimlichen Verbindungen, keine versteckten Kosten.
+- **Sicherheit ehrlich:** keine Platzhalter, keine toten Knöpfe, keine vorgetäuschten Funktionen.
+- **Nichts Gutes kaputt machen:** Reparaturen ändern nur das Gemeldete — der Rest bleibt, wie er funktioniert.
+- **Ehrlich über Grenzen:** Was noch Test braucht, steht als Test da. Was Vision ist, heißt Vision.
 
-## More examples
+## Ehrlich gesagt
 
-Explore other examples of using the Netlify platform and primitives (with or without a framework) in this [examples repo](https://github.com/netlify/examples).
+Nicht alles ist schon fertig getestet, und ich lerne jeden Tag weiter —
+oft nach langen Schichten in der Küche, manchmal Tage am Stück.
+Aber das hier ist echte Arbeit: bauen, testen, Fehler finden, verbessern.
+
+**Weiter, immer weiter. Bruchpilot mit Stil landet immer sicher.** 🤠
